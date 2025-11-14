@@ -194,7 +194,7 @@ var GP = GP || {};
                             color: c[cli++],
                             specular: 0xbbbbbb,
                             shininess: 120,
-                            specularMap: textureLoader.load("brushedmetal.png")
+                            specularMap: textureLoader.load("/brushedmetal.png")
                         });
 
                         ball = new THREE.Mesh(g, m);
